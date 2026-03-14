@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Water_Project.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f7bf46fe6442a3e318cecf9a2557824b22298bf")]
 [assembly: System.Reflection.AssemblyProductAttribute("Water_Project.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Water_Project.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
